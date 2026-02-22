@@ -1,0 +1,40 @@
+{
+    "name": "n8n-nodes-briaai",
+    "version": "0.1.14",
+    "description": "n8n node for BriaAI API",
+    "keywords": [
+        "n8ncommunity-node-package"
+    ],
+    "license": "MIT",
+    "homepage": "https://github.com/BadCat5992/briaai-custom-n8n-node",
+    "author": {
+        "name": "Julius",
+        "email": "juliusspindler180@gmail.com"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/BadCat5992/briaai-custom-n8n-node.git"
+    },
+    "main": "dist/index.js",
+    "scripts": {
+        "build": "tsc",
+        "dev": "tsc --watch"
+    },
+    "n8n": {
+        "n8nNodesApiVersion": 1,
+        "credentials": [
+            "dist/credentials/BriaAIApi.credentials.js"
+        ],
+        "nodes": [
+            "dist/nodes/BriaAI/BriaAI.node.js",
+            "dist/nodes/BriaAI/BriaAIAutoDownloader.node.js"
+        ]
+    },
+    "devDependencies": {
+        "@types/node": "^18.15.11",
+        "typescript": "^5.9.3"
+    },
+    "peerDependencies": {
+        "n8n-workflow": "*"
+    }
+}
